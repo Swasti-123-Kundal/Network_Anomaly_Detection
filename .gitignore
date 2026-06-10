@@ -1,0 +1,49 @@
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.log
+*.egg-info/
+
+# Virtual environments
+/.venv/
+venv/
+env/
+ENV/
+
+# Build & packaging
+/build/
+/dist/
+/.eggs/
+
+# Temporary runtime files (recreated each run)
+/temp_live.pcap
+/src/temp_live.csv
+/src/temp_live.pcap
+*.joblib
+
+# Scratch / test output CSVs
+/scratch/
+
+# IDE / editor settings
+.vscode/
+.idea/
+.claude/
+
+# Streamlit / misc state
+/.streamlit/
+
+# Environment variables
+.env
+
+# Large data & model files (use Git LFS or external storage for these)
+data/
+models/
+binary_models/
+*.pkl
+*.npy
+*.csv
+*.pcap
+*.db
