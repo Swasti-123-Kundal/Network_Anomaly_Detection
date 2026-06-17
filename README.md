@@ -730,13 +730,5 @@ This project is licensed under the **MIT License**. See [LICENSE](LICENSE) for d
 
 ---
 
-<div align="center">
 
-**Betül Danışmaz · Mustafa Emre Bıyık**
 
-[GitHub Repository](https://github.com/betuldanismaz/Network_Anomaly_Detection)
-
-[![GitHub Stars](https://img.shields.io/github/stars/betuldanismaz/Network_Anomaly_Detection?style=social)](https://github.com/betuldanismaz/Network_Anomaly_Detection)
-[![GitHub Forks](https://img.shields.io/github/forks/betuldanismaz/Network_Anomaly_Detection?style=social)](https://github.com/betuldanismaz/Network_Anomaly_Detection)
-
-</div>
